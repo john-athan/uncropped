@@ -9,7 +9,7 @@
  * notice that in a manifest check, so it lives here where it can be run.
  *
  * No DOM and no chrome APIs, on purpose. Loaded as a plain script beside
- * content.js and inside offscreen.html, and required directly by test.js.
+ * content.js and inside offscreen.html, and required directly by test/geometry.test.js.
  */
 
 // Chrome refuses a canvas with a side longer than this.
@@ -101,7 +101,7 @@ function tileRect(crop, dx, dy, dpr, scale, bitmapWidth, bitmapHeight) {
   };
 }
 
-// For test.js only. A plain <script> and executeScript both leave `module`
+// For test/geometry.test.js only. A plain <script> and executeScript both leave `module`
 // undefined, so this is inert everywhere the extension actually runs.
 if (typeof module !== 'undefined') {
   module.exports = { MAX_CANVAS_DIM, tilePlan, canvasFit, tileRect };
