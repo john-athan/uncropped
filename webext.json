@@ -1,5 +1,6 @@
 {
   "zip": "uncropped-{version}.zip",
+  "storeId": "jbmldbdipagojpopeadahbnbeidiiiej",
   "ignore": ["await fetch\\(dataUrl\\)"],
   "urls": ["^https?://(www\\.)?w3\\.org", "^https?://(www\\.)?github\\.com/john-athan"],
   "versionIn": [{"file": "src/content.js", "pattern": "VERSION\\s*=\\s*'([^']+)'"}],
